@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZhiNao Robotic Arm | Simulation Research</title>
+  <meta name="description" content="ZhiNao Robotic Arm studies how a robot can use the outcomes of its own attempts when choosing a station in physics simulation.">
+  <link rel="alternate" hreflang="en" href="zhinao-robot-arm.html">
+  <link rel="alternate" hreflang="zh-CN" href="zhinao-robot-arm-zh.html">
+  <link rel="stylesheet" href="styles.css?v=arm-project">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Laoxin99</a>
+    <div class="header-tools">
+      <div class="page-controls" aria-label="Page navigation">
+        <a href="index.html">Home</a>
+      </div>
+      <nav aria-label="Page navigation">
+        <a href="index.html#research">Research projects</a>
+      </nav>
+      <div class="language-switch" aria-label="Language">
+        <a href="zhinao-robot-arm.html" lang="en" aria-current="true">English</a>
+        <a href="zhinao-robot-arm-zh.html" lang="zh-CN">中文</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="story-page">
+    <header class="story-hero">
+      <p class="eyebrow">Physics simulation</p>
+      <h1>ZhiNao Robotic Arm</h1>
+      <p class="story-intro">How does a rejected delivery affect the next choice of station?</p>
+      <p class="lead">In the simulated task, the arm carries an item to a station. It can reach the station as planned and still have the delivery rejected. The research asks how the arm can use that experience when it faces the next choice.</p>
+    </header>
+
+    <section class="research-grid" aria-label="What the experiment measures">
+      <article>
+        <h2>Arrival</h2>
+        <p>Did the arm reach the assigned station? How long did the movement take?</p>
+      </article>
+      <article>
+        <h2>Acceptance</h2>
+        <p>Did the station accept the item after arrival? This outcome is recorded separately.</p>
+      </article>
+      <article>
+        <h2>Next choice</h2>
+        <p>When the available stations are compared again, does reading acceptance and rejection records change the preferred station?</p>
+      </article>
+    </section>
+
+    <section class="section-panel arm-comparison">
+      <h2>How we compare choices</h2>
+      <dl>
+        <dt>Movement only</dt>
+        <dd>Compare the stations using the recorded movement performance.</dd>
+        <dt>Movement and delivery outcomes</dt>
+        <dd>Keep the same starting state and candidate stations, and let the decision process also use the arm’s previous delivery outcomes. Compare the resulting offline choices.</dd>
+      </dl>
+      <p class="status">The current research setting is physics simulation. A subsequent trial would measure whether the chosen delivery succeeds when carried out.</p>
+    </section>
+
+    <a class="story-link" href="index.html">Back to homepage</a>
+  </main>
+</body>
+</html>

@@ -827,3 +827,23 @@ ol {
     line-height: 1.88;
   }
 }
+
+.research-projects {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 18px;
+}
+
+.arm-comparison {
+  margin-top: 18px;
+}
+
+.arm-comparison dt {
+  font-weight: 800;
+}
+
+.arm-comparison dd {
+  margin: 4px 0 16px;
+  color: var(--muted);
+}

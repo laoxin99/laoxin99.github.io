@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>智脑机械臂｜仿真研究</title>
+  <meta name="description" content="智脑机械臂在物理仿真中研究机械臂怎样把自己的交付经历用于下一次工位选择。">
+  <link rel="alternate" hreflang="en" href="zhinao-robot-arm.html">
+  <link rel="alternate" hreflang="zh-CN" href="zhinao-robot-arm-zh.html">
+  <link rel="stylesheet" href="styles.css?v=arm-project">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index-zh.html">缪霖</a>
+    <div class="header-tools">
+      <div class="page-controls" aria-label="页面导航">
+        <a href="index-zh.html">返回主页</a>
+      </div>
+      <nav aria-label="页面导航">
+        <a href="index-zh.html#research">研究入口</a>
+      </nav>
+      <div class="language-switch" aria-label="语言">
+        <a href="zhinao-robot-arm.html" lang="en">English</a>
+        <a href="zhinao-robot-arm-zh.html" lang="zh-CN" aria-current="true">中文</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="story-page">
+    <header class="story-hero">
+      <p class="eyebrow">物理仿真</p>
+      <h1>智脑机械臂</h1>
+      <p class="story-intro">一次拒收，会怎样影响机械臂下一次选站？</p>
+      <p class="lead">在仿真任务中，机械臂把物件送到工位。机械臂可以按要求到位，但工位仍可能拒收。我们研究的是，机械臂下次面对选择时，怎样利用这次亲身经历。</p>
+    </header>
+
+    <section class="research-grid" aria-label="实验看什么">
+      <article>
+        <h2>到位</h2>
+        <p>机械臂是否到达指定工位？运动用了多长时间？</p>
+      </article>
+      <article>
+        <h2>签收</h2>
+        <p>到位后，工位是否接收物件？签收结果单独记录。</p>
+      </article>
+      <article>
+        <h2>下一次选站</h2>
+        <p>再次比较可用工位时，读取过去的签收与拒收记录，会不会改变首选？</p>
+      </article>
+    </section>
+
+    <section class="section-panel arm-comparison">
+      <h2>怎样做对照</h2>
+      <dl>
+        <dt>只参考运动表现</dt>
+        <dd>用已记录的运动表现比较工位。</dd>
+        <dt>同时参考交付结果</dt>
+        <dd>使用相同的起始状态和候选工位，让决策过程也能读取机械臂自己的交付经历，再比较两次离线选站。</dd>
+      </dl>
+      <p class="status">当前研究在物理仿真中进行。要判断选站是否带来交付收益，还需要执行后续任务并记录实际签收结果。</p>
+    </section>
+
+    <a class="story-link" href="index-zh.html">返回主页</a>
+  </main>
+</body>
+</html>
