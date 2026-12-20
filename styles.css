@@ -847,3 +847,31 @@ ol {
   margin: 4px 0 16px;
   color: var(--muted);
 }
+
+.updates-panel > :first-child,
+.latest-update {
+  grid-column: 1 / -1;
+}
+
+.latest-update {
+  padding: clamp(16px, 3vw, 28px);
+}
+
+.latest-update-content {
+  max-width: 49rem;
+}
+
+.latest-update h3 {
+  margin: 0 0 16px;
+  font-size: clamp(22px, 3vw, 30px);
+  line-height: 1.25;
+}
+
+.latest-update ul {
+  padding-inline-start: 1.4rem;
+}
+
+.latest-update .status {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
